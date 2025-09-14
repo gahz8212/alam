@@ -1,0 +1,195 @@
+.container {
+  position: relative;
+}
+
+.container .card {
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3);
+  width: 200px;
+  height: 120px;
+  background-color: beige;
+  border-radius: 10px;
+
+  backface-visibility: hidden;
+  position: relative;
+  margin: 20px;
+}
+.container .card .si {
+  position: absolute;
+  top: 10px;
+  left: 15px;
+  font-size: 16px;
+}
+.container .card .gu {
+  text-align: center;
+  position: absolute;
+  top: 15px;
+  left: 55px;
+
+  font-size: 12px;
+}
+.container .card .value {
+  font-size: 12px;
+  width: 150px;
+  text-align: center;
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: auto;
+  bottom: 20px;
+}
+.container .card .time {
+  font-size: 12px;
+  width: 150px;
+  text-align: center;
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: auto;
+  bottom: 5px;
+}
+
+.container .card.gradenull {
+  background-color: gray;
+  color: #fff;
+  position: relative;
+}
+.container .card.gradenull::before {
+  content: "알수없음";
+  position: absolute;
+  width: 120px;
+  height: 25px;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  text-align: center;
+  background-color: #fff;
+  color: gray;
+  border-radius: 5px;
+  font-size: 18px;
+  padding: 5px 0;
+}
+.container .card.grade1 {
+  background-color: royalblue;
+  color: #fff;
+  position: relative;
+}
+.container .card.grade1::before {
+  content: "좋음";
+  position: absolute;
+  width: 50px;
+  height: 25px;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  text-align: center;
+  background-color: #fff;
+  color: royalblue;
+  border-radius: 5px;
+  font-size: 18px;
+  padding: 5px 0;
+}
+.container .card.grade2 {
+  background-color: lightskyblue;
+  color: #fff;
+}
+.container .card.grade2::before {
+  content: "보통";
+  position: absolute;
+  width: 50px;
+  height: 25px;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  text-align: center;
+  background-color: #fff;
+  color: lightskyblue;
+  border-radius: 5px;
+  font-size: 20px;
+  padding: 5px 0;
+}
+.container .card.grade3 {
+  background-color: yellow;
+  color: #fff;
+}
+.container .card.grade3::before {
+  content: "한때나쁨";
+  position: absolute;
+  width: 120px;
+  height: 25px;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  text-align: center;
+  background-color: #fff;
+  color: yellow;
+  border-radius: 5px;
+  font-size: 20px;
+  padding: 5px 0;
+}
+.container .card.grade4 {
+  background-color: orange;
+  color: #fff;
+}
+.container .card.grade4::before {
+  content: "나쁨";
+  position: absolute;
+  width: 50px;
+  height: 25px;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  text-align: center;
+  background-color: #fff;
+  color: orange;
+  border-radius: 5px;
+  font-size: 20px;
+  padding: 5px 0;
+}
+.container .card.grade5 {
+  background-color: red;
+  color: #fff;
+}
+.container .card.grade5::before {
+  content: "매우 나쁨";
+  position: absolute;
+  width: 120px;
+  height: 25px;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  text-align: center;
+  background-color: #fff;
+  color: red;
+  border-radius: 5px;
+  font-size: 20px;
+  padding: 5px 0;
+}
+.container .star {
+  cursor: pointer;
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  perspective: 300px;
+  /* background-color: blue; */
+  color: white;
+}
+.container .star.check {
+  color: black;
+}
+.container .star .material-symbols-outlined {
+  font-size: 20px;
+}
